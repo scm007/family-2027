@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Choose the family password</title>
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/lock.js" defer></script>
+  <script src="../js/setup.js" defer></script>
+</head>
+<body class="unlock">
+  <main>
+    <h1>Choose the family password</h1>
+    <p>This is for whoever runs the site. Keep the suggestion or type your own, and save it somewhere safe. It can’t be recovered, and it never leaves this page.</p>
+    <form id="setup-form">
+      <label for="password">Password</label>
+      <input id="password" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+      <p class="error" id="error" role="alert"></p>
+      <button id="make">Make the code</button>
+    </form>
+    <div id="result" class="result" hidden>
+      <p>Save the password first. Then copy this code and send it to Claude in the project. The code is safe to send, because it doesn’t open anything without the password.</p>
+      <textarea id="code" readonly aria-label="Code to send"></textarea>
+      <button type="button" id="copy">Copy the code</button>
+      <p id="status" role="status"></p>
+    </div>
+  </main>
+</body>
+</html>
